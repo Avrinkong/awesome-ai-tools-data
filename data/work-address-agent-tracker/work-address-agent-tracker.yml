@@ -1,0 +1,15 @@
+name: "Work Address Agent Tracker"
+description: "Work Address Agent Tracker records how long coding agents such as Claude Code and Codex work on a client project, and lists agent time apart from human time on reports and invoices. Its server collector is open source under the MIT license."
+source_url: "https://address.work/en/agents/"
+featured: false
+category:
+  - "developer-tools"
+  - "productivity-tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/address.work.ico"
+markdown: "## Overview\n\nWork Address Agent Tracker adds the running time of coding agents to the Work Address time tracking service. On a computer, the Work Address desktop timer reads the local session logs of Claude Code and Codex while the user's timer runs. On servers and in CI, a separate command-line collector records runs of Claude Code, Codex, OpenClaw and Kimi Code; Hermes Agent support is experimental.\n\nEach agent has its own rate and its own line on the project invoice. According to the site, code, responses and file paths are not uploaded, while prompts can be sent (up to 4,000 characters). Recording is off until the project owner turns it on.\n\nThe collector is published under the MIT license and needs Node.js 22.16 or later and a Work Address project. Work Address has a free plan with 14 days of visible history.\n\n## Links\n\n- Website: <https://address.work/en/agents/>\n- Repository: <https://github.com/work-address/dashboard/tree/main/packages/agent-tracker>\n\nListed under Developer Tools, Productivity Tools.\n"
+updated_at: "2026-12-13 08:12"

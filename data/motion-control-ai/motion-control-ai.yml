@@ -1,0 +1,13 @@
+name: "Motion Control AI"
+description: "Motion Control AI animates a character image with the movement of a reference video, using Kuaishou's Kling 2.6 and 3.0 Motion Control models. Generation costs credits; a new account gets 20, enough for one 3 to 5 second clip at 720p."
+source_url: "https://motioncontrolai.online/"
+featured: false
+category:
+  - "image-to-video"
+  - "video-generators"
+tags:
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/motioncontrolai.online.ico"
+markdown: "## Overview\n\nMotion Control AI is a third-party web tool built on Kuaishou's Kling 2.6 and Kling 3.0 Motion Control models. Users upload a character image and a motion reference video, add an optional prompt, and get a video in which the character follows the movement of the clip. The credit cost is shown before each generation. A second tool creates new camera angles of a still image.\n\nNew accounts receive 20 one-time credits, enough for one 3 to 5 second Kling 2.6 video at 720p. Kling 3.0, 1080p output and clips of up to 30 seconds need a credit pack or a subscription.\n\n## Links\n\n- Website: <https://motioncontrolai.online/>\n- Pricing: <https://motioncontrolai.online/pricing>\n\nListed under Image to Video, AI Video Generators.\n"
+updated_at: "2026-12-13 08:12"

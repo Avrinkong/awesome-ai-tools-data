@@ -1,0 +1,13 @@
+name: "PetPicto"
+description: "PetPicto combines separate photos of people and pets into one AI portrait in a chosen scene. Three watermarked previews are free; a finished digital portrait costs $19, or $33 for all three."
+source_url: "https://petpicto.com/"
+featured: false
+category:
+  - "pets"
+  - "image-generators"
+  - "art-generators"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/petpicto.com.ico"
+markdown: "## Overview\n\nPetPicto is a browser tool that builds a single portrait from separate photos of pets and their owners, in studio, outdoor or cartoon scenes. Users compare three watermarked previews, without an account, before paying. A purchase is a one-time payment of $19 for one portrait or $33 for all three, delivered as digital files of up to 3200 x 4000 pixels. The site says an exact likeness is not guaranteed.\n\n## Links\n\n- Website: <https://petpicto.com/>\n- Pricing: <https://petpicto.com/pricing>\n\nListed under Pets, AI Image Generators, AI Art Generators.\n"
+updated_at: "2026-12-13 08:12"
