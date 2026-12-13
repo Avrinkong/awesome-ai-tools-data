@@ -1,0 +1,32 @@
+name: Lead Scorer MCP
+description: Lead Scorer connects AI assistants to a B2B workspace for monitoring market activity, planning and scheduling approved LinkedIn content, qualifying prospects, and tracking sales opportunities. The hosted MCP uses OAuth. A free plan includes the CRM and MCP connection.
+source_url: https://lead-scorer.com/mcp-server
+featured: false
+category:
+- workflow-automation
+- crm
+- marketing-content
+tags:
+- api
+- free-plan
+- plugin
+collection: marketing-sales
+icon_url: https://raw.githubusercontent.com/nymphar-ai/lead-scorer-plugin/466f8005185bf2b3d2c2374ed349e2d2b78a9020/plugins/lead-scorer-outreach/assets/logo.png
+markdown: |
+  ## Overview
+
+  Lead Scorer connects an AI assistant to a shared workspace for B2B marketing and sales. Teams can monitor posts and comments, prepare content from market research, schedule approved LinkedIn posts, qualify prospects against product-specific criteria, and track opportunities through closing.
+
+  The hosted MCP server uses OAuth and Streamable HTTP. Lead Scorer Outreach, the companion plugin for Claude Code and Codex, adds 32 workflow skills. The hosted service and plugin are proprietary.
+
+  ## Pricing
+
+  The free plan includes a CRM workspace and the MCP connection. Pro starts at €99 per month. Some enrichment operations consume credits. See the [official pricing page](https://lead-scorer.com/#pricing).
+
+  ## Links
+
+  - [MCP connection guide](https://lead-scorer.com/docs/mcp)
+  - [Lead Scorer Outreach plugin](https://lead-scorer.com/plugin)
+
+  Listed under Workflow Automation, CRM, and Marketing Content & Plans.
+updated_at: 2026-12-13 09:44
