@@ -1,0 +1,13 @@
+name: "Faceless Reels AI"
+description: "Faceless Reels AI is a browser studio that turns a topic into a narrated vertical video of 5 to 60 seconds, with an editable script and scenes, captions and music. It exports the video and an SRT caption file; generation needs a paid plan."
+source_url: "https://facelessreels-ai.com/"
+featured: false
+category:
+  - "text-to-video"
+  - "short-clips"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/facelessreels-ai.com.ico"
+markdown: "## Overview\n\nFaceless Reels AI is a browser studio for short vertical videos without a presenter on camera. It drafts a script and a scene plan from a topic, in English, Spanish or Chinese. Users can rewrite, reorder, split or lock scenes, then pick the narrator, caption style and music before rendering a 9:16 video of 5 to 60 seconds. The finished video and its SRT captions can be downloaded.\n\nThe site names the models it runs on, among them Kling 3 Pro and Seedance 2 and 2.5 for video. Generation uses subscription credits, and new accounts get none for free. Plans start at $19 a month, or $16 a month billed yearly.\n\n## Links\n\n- Website: <https://facelessreels-ai.com/>\n- Pricing: <https://facelessreels-ai.com/pricing>\n\nListed under Text to Video, Short Clips & Repurposing, AI Video Generators.\n"
+updated_at: "2026-12-13 08:12"
