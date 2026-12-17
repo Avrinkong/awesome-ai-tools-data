@@ -1,0 +1,16 @@
+name: "Keenable"
+description: "Keenable is a web search and page-fetch API for AI agents, returning ranked results and pages as clean markdown, with official SDKs, a CLI and a hosted MCP server. Offers a free plan and pay-as-you-go pricing."
+source_url: "https://keenable.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "api"
+  - "free-plan"
+  - "cli"
+collection: "agents-automation"
+icon_url: "https://github.com/keenableai.png"
+markdown: "## Overview\n\nKeenable is a web search and page-fetch API built for AI agents. Search returns ranked results with snippets; fetch returns any page as clean markdown. It runs on Keenable's own web index.\n\nWays to use it: official SDKs (`pip install keenable`, `npm install keenable`, plus Go and Rust), the open-source Keenable CLI, and a hosted MCP server at `https://api.keenable.ai/mcp` for Claude Code, Cursor, Codex and other MCP clients. Requests use an API key (`KEENABLE_API_KEY`); a keyless option with per-IP limits is also available.\n\n## Pricing\n\nA free API key includes 100,000 requests a month, then $4 per 1,000. See the [pricing docs](https://docs.keenable.ai/pricing).\n\n## Links\n\n- [Documentation](https://docs.keenable.ai)\n- [MCP server](https://docs.keenable.ai/mcp-server)\n- [Keenable CLI](https://github.com/keenableai/keenable-cli)\n\nListed under AI Search Engines, Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-15 11:40"
