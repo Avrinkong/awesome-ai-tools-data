@@ -1,0 +1,13 @@
+name: "LUT Generator"
+description: "LUT Generator matches a photo or SDR video frame to a reference image in the browser and exports the color look as a reusable .cube LUT for photo and video editors. Matching and PNG previews are free; custom .cube exports and AI color suggestions use paid credits."
+source_url: "https://ailutgenerator.online/"
+featured: false
+category:
+  - "video-editors"
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/ailutgenerator.online.ico"
+markdown: "## Overview\n\nLUT Generator builds a color lookup table from a source and a reference: a photo, or a frame of an SDR H.264 video of up to 60 seconds, is matched to a reference image or a look from its gallery. Users adjust strength, exposure, contrast and saturation in a split preview, then export a .cube file at 33 or 65 points in sRGB or Rec.709 for editors such as DaVinci Resolve, Premiere Pro and Final Cut Pro. Matching runs in the browser and original media stays on the device; only optional AI color suggestions send a reduced preview.\n\n## Pricing\n\nMatching, fine-tuning and PNG previews are free. New accounts get 5 credits, and each custom .cube export or AI request uses 1 credit. Plans start at $5.99 a month for 10 credits, and one-time packs at $4.90 for 5 credits.\n\n## Links\n\n- Website: <https://ailutgenerator.online/>\n- Pricing: <https://ailutgenerator.online/pricing>\n\nListed under AI Video Editors, AI Photo Editors.\n"
+updated_at: "2026-12-17 00:40"
