@@ -1,0 +1,30 @@
+name: "ai-panel"
+description: "ai-panel is an MIT-licensed, self-hosted AI API gateway written in Go (Kratos) with a React console. It provides OpenAI- and Anthropic-compatible endpoints and cross-protocol conversion, upstream key pooling with automatic failover, RPM/TPM rate limits, and prepaid usage billing."
+source_url: "https://github.com/ai-dashboad/ai-panel"
+featured: false
+category:
+  - "developer-tools"
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview
+
+ai-panel is an MIT-licensed, self-hosted AI API gateway in Go and React. It exposes OpenAI- and Anthropic-compatible endpoints, pools upstream keys with automatic failover, applies RPM/TPM rate limits, and supports prepaid usage billing.
+
+## License
+
+MIT
+
+## Implementation Language
+
+Go
+
+## Repository
+
+https://github.com/ai-dashboad/ai-panel
+"
+updated_at: "2026-12-20 01:05"
