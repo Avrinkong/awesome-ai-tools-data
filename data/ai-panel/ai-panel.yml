@@ -1,9 +1,8 @@
 name: "ai-panel"
-description: "ai-panel is an MIT-licensed, self-hosted AI API gateway written in Go (Kratos) with a React console. It provides OpenAI- and Anthropic-compatible endpoints and cross-protocol conversion, upstream key pooling with automatic failover, RPM/TPM rate limits, and prepaid usage billing."
+description: "ai-panel is an MIT-licensed, self-hosted AI API gateway in Go and React that pools upstream provider keys with failover and gives each customer an OpenAI- and Anthropic-compatible key with a prepaid balance, rate limits and usage billing, so it can be used to resell model access."
 source_url: "https://github.com/ai-dashboad/ai-panel"
 featured: false
 category:
-  - "developer-tools"
   - "llm-gateways"
 tags:
   - "open-source"
@@ -11,20 +10,5 @@ tags:
   - "api"
 collection: "models-infrastructure"
 icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
-markdown: "## Overview
-
-ai-panel is an MIT-licensed, self-hosted AI API gateway in Go and React. It exposes OpenAI- and Anthropic-compatible endpoints, pools upstream keys with automatic failover, applies RPM/TPM rate limits, and supports prepaid usage billing.
-
-## License
-
-MIT
-
-## Implementation Language
-
-Go
-
-## Repository
-
-https://github.com/ai-dashboad/ai-panel
-"
-updated_at: "2026-12-20 01:05"
+markdown: "## Overview\n\nai-panel is an MIT-licensed, self-hosted AI API gateway written in Go (Kratos) with a React console, shipped as a single Docker image. It exposes OpenAI- and Anthropic-compatible endpoints with conversion between the two protocols, pools upstream provider keys with health checks, cooldown and failover before the first byte, applies RPM and TPM limits, and meters usage per key.\n\nIt includes the tools to resell model access: per-customer keys, prepaid balances, price multipliers and recharge packages. Resellers must check that this is allowed by their upstream providers' terms.\n\n## Pricing\n\nFree to self-host under the MIT licence.\n\n## Links\n\n- Repository: <https://github.com/ai-dashboad/ai-panel>\n\nListed under LLM Gateways & Routers.\n"
+updated_at: "2026-12-20 17:30"
