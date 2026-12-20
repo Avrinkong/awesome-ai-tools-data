@@ -1,0 +1,13 @@
+name: "Outreach2day"
+description: "Outreach2day sells cold email mailboxes at $2.50 per mailbox a month, each with warmup, a sequencer and its own analytics. AI assistants such as Claude, ChatGPT, Cursor or Codex can plan campaigns and sort replies through its MCP server."
+source_url: "https://outreach2day.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "sales-assistants"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/outreach2day.com.ico"
+markdown: "## Overview\n\nOutreach2day sets up mailboxes for cold email: pre-warmed mailboxes on domains it provides, or new mailboxes on the customer's own domains with 14 days of warmup. Every mailbox comes with warmup, a sequencer with follow-up steps, send windows and daily caps, one inbox for replies, and its own reports on inbox placement, spam and bounce rates. Through its MCP server, an AI assistant such as Claude, ChatGPT, Cursor or Codex can plan a campaign, sort replies and check mailboxes, and a campaign goes out once the user approves it. An API covers domains, DNS records, mailboxes, warmup and replies.\n\n## Pricing\n\nPaid: $2.50 per mailbox a month, with warmup, the sequencer, the MCP server and the API included. Domains are paid for at the first checkout.\n\n## Links\n\n- Website: <https://outreach2day.com/>\n- Pricing: <https://outreach2day.com/pricing>\n\nListed under Email Assistants, Sales Assistants.\n"
+updated_at: "2026-12-20 17:10"
