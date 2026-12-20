@@ -1,0 +1,13 @@
+name: "Vibeframes"
+description: "Vibeframes is a free search engine for film stills: describe a shot by lighting, colour, framing or mood and it finds matching frames among more than 6 million from films, trailers and openly licensed footage, with mood boards and a remote MCP server."
+source_url: "https://vibeframes.app/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "design-assistants"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/vibeframes.app.ico"
+markdown: "## Overview\n\nVibeframes is a visual search engine for cinematography reference, for filmmakers, designers and people making AI video. People describe a feeling, a colour or a camera move, such as \"teal and orange rooftop\", and it finds matching frames among more than 6 million stills from films, trailers and openly licensed footage, each tagged by shot size, lighting, palette, time of day and mood. Searches can be filtered by colour, frames can be collected on mood boards, and a free remote MCP server at <https://vibeframes.app/mcp> brings the search to AI assistants.\n\nFrames from trailers and films are shown at reduced size as reference only, and their rights stay with their owners. Downloads are offered for public-domain and openly licensed footage, with credit and licence text.\n\n## Pricing\n\nFree. Boards are kept in the browser, or in an account after sign-in.\n\n## Links\n\n- Website: <https://vibeframes.app/>\n- Licences: <https://vibeframes.app/licensing/>\n\nListed under AI Search Engines, Design Assistants.\n"
+updated_at: "2026-12-20 17:10"
