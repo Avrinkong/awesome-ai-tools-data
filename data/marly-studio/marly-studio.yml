@@ -1,0 +1,12 @@
+name: "Marly Studio"
+description: "Marly Studio is an AI shorts clipper: it finds moments in a long video or stream VOD, cuts them into vertical 9:16 clips with burned-in captions and the reason each was picked, and exports MP4s at up to 60fps. Free weekly hours, paid plans from $9 a month."
+source_url: "https://marly.studio/"
+featured: false
+category:
+  - "short-clips"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/marly.studio.ico"
+markdown: "## Overview\n\nMarly Studio turns long videos and stream VODs into vertical 9:16 shorts. Users upload a file (MP4, M4V, MOV, MKV or WebM) or import a public Twitch, Kick or TikTok VOD link, review the clips it picks, each with burned-in captions and a plain-language reason it was chosen, and download them as MP4s at up to 60fps. YouTube import is disabled for now. Agents can create jobs and fetch clips through its remote MCP endpoint with a scoped token.\n\n## Pricing\n\nGuests can use it without an account for 3 jobs a week, one at a time, up to 1 hour per source. The Free plan with Google sign-in gives 3 hours of source video a week (10 jobs). Plus costs $9 a month for 8 hours a week, Pro $19 for 18 hours and Studio $49 for 50 hours. Free exports carry a watermark, which paid plans remove.\n\n## Links\n\n- Website: <https://marly.studio/>\n- Pricing: <https://marly.studio/pricing>\n\nListed under Short Clips & Repurposing.\n"
+updated_at: "2026-12-20 17:20"
