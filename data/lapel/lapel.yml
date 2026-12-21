@@ -1,0 +1,11 @@
+name: "Lapel"
+description: "Lapel makes professional and LinkedIn headshots from one selfie, with 20 styles and a free watermarked first headshot."
+source_url: "https://lapelshot.com/"
+featured: false
+category:
+  - "avatar-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/lapelshot.com.ico"
+markdown: "## Overview\n\nLapel makes professional and LinkedIn headshots from one selfie, with 20 styles and a free watermarked first headshot.\n\n## Links\n\n- Website: <https://lapelshot.com/>\n\nListed under Avatars & Headshots.\n"
+updated_at: "2026-12-21 14:45"
