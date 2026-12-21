@@ -1,0 +1,11 @@
+name: "StencilMint"
+description: "StencilMint turns a photo into a line, shaded or solid stencil for tattoo artists and makers, printed at exact size or exported as SVG and PDF."
+source_url: "https://stencilmint.com/"
+featured: false
+category:
+  - "tattoo-design"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/stencilmint.com.ico"
+markdown: "## Overview\n\nStencilMint turns a photo into a line, shaded or solid stencil for tattoo artists and makers, printed at exact size or exported as SVG and PDF.\n\n## Links\n\n- Website: <https://stencilmint.com/>\n\nListed under Tattoo Design.\n"
+updated_at: "2026-12-21 14:45"
