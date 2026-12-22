@@ -1,0 +1,11 @@
+name: "Plura"
+description: "Plura is a browser extension that sends one prompt to your own ChatGPT, Claude, Gemini, Perplexity, Grok and DeepSeek tabs and shows the answers side by side, with folders, a prompt library, search and export."
+source_url: "https://askplura.com/"
+featured: false
+category:
+  - "ai-chatbots"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/askplura.com.ico"
+markdown: "## Overview\n\nPlura is a browser extension that sends one prompt to your own ChatGPT, Claude, Gemini, Perplexity, Grok and DeepSeek tabs and shows the answers side by side. It uses the accounts you are already signed in to, so there is no extra AI bill. It also adds folders, a prompt library, search and export across chats.\n\n## Links\n\n- Website: <https://askplura.com/>\n\nListed under AI Chatbots.\n"
+updated_at: "2026-12-22 09:00"
