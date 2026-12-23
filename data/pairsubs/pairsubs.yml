@@ -1,0 +1,14 @@
+name: "PairSubs"
+description: "PairSubs is a browser extension for Chrome and Firefox that shows two subtitle lines on Netflix and YouTube, the language you are learning and your own, with tap-a-word meanings and AI line explanations on Pro."
+source_url: "https://pairsubs.com/"
+featured: false
+category:
+  - "language-learning"
+  - "captions-subtitles"
+tags:
+  - "Browser Extension"
+  - "Free Plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/pairsubs.com.ico"
+markdown: "## Overview\n\nPairSubs is a browser extension for Chrome and Firefox that shows two subtitle lines on Netflix and YouTube, the language you are learning and your own, with tap-a-word meanings and AI line explanations on Pro. Translation runs on the device where the browser supports it, with a cloud fallback. You can blur the translation line, jump between lines and save words. Desktop only.\n\n## Pricing\n\nThe free plan includes dual subtitles, 40 word lookups a day and 25 saved words. Pro costs $5 a month or $36 a year with a 7-day trial and adds unlimited saved words, Anki and CSV export, line looping and AI explanations. A lifetime licence is $59 for the first 100 buyers, then $79.\n\n## Links\n\n- Website: <https://pairsubs.com/>\n\nListed under Language Learning, Captions & Subtitles.\n"
+updated_at: "2026-12-23 08:40"
