@@ -1,0 +1,13 @@
+name: "Autotouch AI"
+description: "Autotouch AI is a sales engagement platform for B2B teams. It builds lead lists, finds work emails and mobile numbers, and runs sequences of email, calls and LinkedIn steps, with a built-in dialer. 50 free credits; paid plans start at $299 a month."
+source_url: "https://www.autotouch.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "lead-generation"
+tags:
+  - "free-trial"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/autotouch.ai.ico"
+markdown: "## Overview\n\nAutotouch AI is a sales engagement platform for B2B teams. Its Research Tables build lists of people and companies and look up work emails and mobile numbers through five data providers in turn. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval. A dialer that calls up to six lines at once is part of every plan, and an MCP server connects AI assistants to the account.\n\n## Pricing\n\nThere are 50 free credits to try it. Starter is $299 a month (1 seat, 5,000 credits), Growth starts at $599 a month (2 seats, 12,000 credits), and Enterprise is custom. Two-way sync with Attio and HubSpot is an add-on on Growth.\n\n## Links\n\n- Website: <https://www.autotouch.ai/>\n- Pricing: <https://www.autotouch.ai/pricing>\n- Documentation: <https://www.autotouch.ai/docs>\n- MCP server: <https://github.com/Autotouch-AI/autotouch-mcp>\n\nListed under Sales Assistants, Lead Generation.\n"
+updated_at: "2026-12-24 09:29"
