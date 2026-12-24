@@ -1,14 +1,16 @@
 ## Overview
 
-Autotouch AI is an AI-first sales engagement platform built for growing B2B sales teams. It combines Research Tables, 5-provider verified work email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, and a 6-line AI-native parallel and power dialer), a Unified Inbox, 2-way Attio and HubSpot sync, and a hosted remote MCP server (Connected Apps MCP) so reps can review every message before it goes out.
+Autotouch AI is a sales engagement platform for B2B teams. Its Research Tables build lists of people and companies and look up work emails and mobile numbers through five data providers in turn. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval. A dialer that calls up to six lines at once is part of every plan, and an MCP server connects AI assistants to the account.
 
 ## Pricing
 
-Try free with 50 credits and an interactive demo (no credit card required). Starter is $299/mo (1 seat, no seat minimum, 5,000 credits), Growth starts at $599/mo (2 seats, 12,000 credits), and Enterprise is custom.
+There are 50 free credits to try it. Starter is $299 a month (1 seat, 5,000 credits), Growth starts at $599 a month (2 seats, 12,000 credits), and Enterprise is custom. Two-way sync with Attio and HubSpot is an add-on on Growth.
 
 ## Links
 
 - Website: <https://www.autotouch.ai/>
+- Pricing: <https://www.autotouch.ai/pricing>
 - Documentation: <https://www.autotouch.ai/docs>
-- Parallel Dialer: <https://www.autotouch.ai/product/parallel-dialer>
-- GitHub & MCP Server: <https://github.com/Autotouch-AI/autotouch-mcp>
+- MCP server: <https://github.com/Autotouch-AI/autotouch-mcp>
+
+Listed under Sales Assistants, Lead Generation.
