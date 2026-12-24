@@ -1,0 +1,15 @@
+name: "ReadHandwriting"
+description: "Batch 10–100 handwritten pages or scanned PDFs into one editable Word (.docx) with side-by-side [unclear] proofreading. 1 free page/day (incl. .docx export), $9.90 one-time 100 credits, no subscription."
+source_url: "https://readhandwriting.com/"
+featured: false
+category:
+  - "ocr"
+tags:
+  - "freemium"
+  - "ocr"
+  - "handwriting"
+  - "pdf"
+collection: "images-design"
+icon_url: "https://img.readhandwriting.com/s_0d3s0y6k5f0r5j/favicon.d26e857071.ico"
+markdown: "## Overview\n\nReadHandwriting transcribes batches of 10–100 handwritten pages and scanned PDFs into one editable Word (.docx) document with side-by-side `[unclear]` proofreading markers. PDF rendering and .docx assembly run locally; OCR runs on cloud vision APIs with 24-hour auto-deletion of edge storage (upstream abuse logs up to 30 days).\n\n## Pricing\n\n1 free page/day with no signup (includes .docx/.txt export) + 3-page interactive demo. Optional $9.90 USD one-time pack for 100 non-expiring page credits (no subscription; +50 bonus pages for first-time buyers through Dec 31, 2026; 14-day unused refund; account required for purchases).\n\n## Links\n\n- Website: <https://readhandwriting.com/>\n- Pricing: <https://readhandwriting.com/pricing>\n"
+updated_at: "2026-12-25 00:42"
